@@ -122,7 +122,7 @@ change the model in
  $this->model = new Event();
  parent::__construct($obj);
 ```
-to your Event, don't forget the use Statement if you don't want to write the classname with namespace.
+to your Entity, don't forget the use Statement if you don't want to write the classname with namespace.
 
 
 If you want to add Options, you can do it like this:
