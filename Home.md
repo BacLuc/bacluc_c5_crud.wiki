@@ -1,5 +1,5 @@
 # How to use basic_table_package
-* Download Zip and unzip or clone into your conrete5 packages folder this project. (You need concrete 5.7.4 or higher for this block)
+* Download Zip and unzip or clone this project into your conrete5 packages folder. (You need concrete 5.7.4 or higher for this block)
 * In your concrete5 Website, go to Extend Concrete5, the BasicTablePackage is Listed. klick Install.
 * Download Zip and unzip [https://github.com/BacLuc/bacluc_event_package](https://github.com/BacLuc/bacluc_event_package) into your conrete5 packages folder.
 * Change the folder name to [yourPackageHandle]
