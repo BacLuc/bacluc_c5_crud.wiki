@@ -1,9 +1,9 @@
 # How to use basic_table_package
-1. Download Zip and unzip or clone into your conrete5 packages folder this project.
-2. In your concrete5 Website, go to Extend Concrete5, the BasicTablePackage is Listed. klick Install.
-3. Download Zip and unzip [https://github.com/BacLuc/bacluc_event_package](https://github.com/BacLuc/bacluc_event_package) into your conrete5 packages folder.
-4. Change the folder name to [yourPackageHandle]
-5. Open [yourPackageHandle]/controller.php, change the following code:
+* Download Zip and unzip or clone into your conrete5 packages folder this project.
+* In your concrete5 Website, go to Extend Concrete5, the BasicTablePackage is Listed. klick Install.
+* Download Zip and unzip [https://github.com/BacLuc/bacluc_event_package](https://github.com/BacLuc/bacluc_event_package) into your conrete5 packages folder.
+* Change the folder name to [yourPackageHandle]
+* Open [yourPackageHandle]/controller.php, change the following code:
 
  ```PHP
 namespace Concrete\Package\BaclucEventPackage;
@@ -46,7 +46,7 @@ $db->query("DELETE FROM BlockTypes WHERE btID = ?", array($blockId));
 ```
 in the try block before parent::uninstall()
 
-6. Rename the File [yourPackageHandle]/src/Event.php to the Name of your Entity. (Has to Start with Camelcase and has to have the same name as the class inside.
+* Rename the File [yourPackageHandle]/src/Event.php to the Name of your Entity. (Has to Start with Camelcase and has to have the same name as the class inside.
 
 Change the Namespace of the File.
 
@@ -129,8 +129,8 @@ If you want to add Options, you can do it like this:
  
 ```PHP
  
-/*
- * add blockoptions here if you wish
+
+ // add blockoptions here if you wish
         $this->requiredOptions = array(
             new TextBlockOption(),
             new DropdownBlockOption(),
@@ -145,12 +145,12 @@ If you want to add Options, you can do it like this:
         ));
 
         $this->requiredOptions[2]->set('optionName', "testlink");
-*/
+
 ```
 
 change getBlockTypeDescription() and getBlockTypeName()
 
-10. 2. In your concrete5 Website, go to Extend Concrete5, your Package is Listed. klick Install, and your Block is now available.
+* 2. In your concrete5 Website, go to Extend Concrete5, your Package is Listed. klick Install, and your Block is now available.
 
 
 
