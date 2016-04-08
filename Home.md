@@ -102,6 +102,8 @@ Leave the getter and setter and magic methods as they are
 ```
 Change this method so that it returns a unique string of your Object to identify for n:m Relations.
 
+Attention, if you change the Fields of the Entity, you have to reinstall the block that the changes have an effect.
+
 
 The src Folder is a little special. You noticed that the Folder is lowercase, but the namespace is camelcase. Concrete5 has so called modified psr4 namespace rule, but in this src Folder, it is the not modified psr4 namespace rule. But the src Folder itself has to be lowercase. Folders in the src Folder have to start with camelcase and no _, and they are mapped to namespaces which start with camelcase and no _. Classes inside these Folders have to be in a file with the same name and a camelcase first letter.
 
